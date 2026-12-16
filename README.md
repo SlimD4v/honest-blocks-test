@@ -1,6 +1,6 @@
 # Честные блоки: тестовая версия для Android
 
-**[Скачать игру](https://raw.githubusercontent.com/SlimD4v/honest-blocks-test/main/honest-blocks-3.apk)** (Android 8 и новее)
+**[Скачать игру](https://raw.githubusercontent.com/SlimD4v/honest-blocks-test/main/honest-blocks-4.apk)** (Android 8 и новее)
 
 1. Откройте скачанный файл. Если телефон спросит, разрешите установку из браузера.
 2. Дальше игра обновляется сама. Иногда она предложит установить новую версию: нажмите «Обновить».
