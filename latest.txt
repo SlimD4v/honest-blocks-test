@@ -1,8 +1,8 @@
-MEUCIGPKg2kDI0ZgHrhumg/Ciu7LgvUtlozOE1ECZ9NnAtbiAiEAnNilUzXV72pQxV9YGytF4WllNyhbBwHOsoCsOg6HJEk=
+MEUCICjRY5Yx0/2nYOUqvEhHvrOtzK86mhU4SisCXbTVVMplAiEAy47uZHhUdDmjOGuuakMUtZkzL40NyF19eizPbRGaKio=
 web=2
 webFile=game-2.html
 webSha=9726884bb8ce742c2945ea8390c4ea40d521d56e3de8a9a93c2da3aac987f8fc
 minApp=2
-app=2
-appFile=honest-blocks-2.apk
-appSha=0886d2c48d5d44774748160d51f76654bf035e3aa39a22abc130ba92ff5e2f14
+app=3
+appFile=honest-blocks-3.apk
+appSha=6e707e5d0dbb7d0e6efef66f034c612ec38cf95269b28841a30898004487ba96
