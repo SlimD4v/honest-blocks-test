@@ -1,8 +1,8 @@
-MEUCIQDI3Z0LcAHmhqu7AThYnsd18pEgwiXnxXuV1jj0LD7DegIgQ9M9gHBSnV1iukNzcNTVA67Q3twVmkJ0gc5gW2bZtCU=
-web=4
-webFile=game-4.html
-webSha=177936dd7692f282c07c4d04b4f7e9a76d4f55a045453666506b998cf3d6020c
-webSize=173613
+MEUCIGt13zso/ZwGDz/Rj5ZUdP7PwtmcELgHDsuABgHk12xVAiEA2ekIOwHZtLcEgk8/q6/FlDFqiQT7cULD9drf1ZFdXSw=
+web=5
+webFile=game-5.html
+webSha=c3b0eee00359ddc9f31cac13b812efdcb192c9412047f0fa48fc5fbd6a9814eb
+webSize=174000
 minApp=5
 app=6
 appFile=honest-blocks-6.apk
